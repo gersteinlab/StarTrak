@@ -1,0 +1,24 @@
+name: startrak2
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.10
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - anndata
+  - matplotlib
+  - opencv
+  - pillow
+  - umap-learn
+  - pytorch
+  - jupyter
+  - nbconvert
+  - ipykernel
+  - samtools
+  - bcftools
+  - htslib
+  - parallel
+  - perl
